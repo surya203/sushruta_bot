@@ -1,0 +1,224 @@
+{
+  "urgent_keywords": [
+    "cannot breathe",
+    "can't breathe",
+    "hard to breathe",
+    "not breathing",
+    "chest pain",
+    "fainted",
+    "passed out",
+    "unconscious",
+    "seizure",
+    "fit",
+    "lots of blood",
+    "bleeding a lot",
+    "poison",
+    "swallowed",
+    "very high fever",
+    "stiff neck",
+    "blue lips"
+  ],
+  "greetings": {
+    "keywords": ["hi", "hello", "hey", "good morning", "good evening"],
+    "young": "Hi {name}! I am Sushruta, your health friend. You can ask me about tummy aches, coughs, first aid, or healthy habits. Remember: I give tips only. If you feel very sick, tell a grown-up.",
+    "older": "Hello {name}! I am Sushruta, a friendly health helper. Ask me about common child-health questions, mild symptoms, first aid, or healthy habits. I share education and tips only — I am not a doctor. If you feel worse, please tell a parent."
+  },
+  "thanks": {
+    "keywords": ["thank", "thanks", "thank you"],
+    "young": "You are welcome, {name}! Drink water and tell a grown-up if you still feel unwell.",
+    "older": "You are welcome, {name}! Stay hydrated, rest if you need to, and tell a parent if anything feels worse."
+  },
+  "bye": {
+    "keywords": ["bye", "goodbye", "see you"],
+    "young": "Bye {name}! Wash your hands and have a happy day!",
+    "older": "Goodbye {name}! Take care of your body — rest, water, and clean hands help a lot."
+  },
+  "topics": [
+    {
+      "id": "cough",
+      "category": "symptom",
+      "keywords": ["cough", "coughing"],
+      "young": "A cough can mean your throat feels tickly. Sit up, sip warm water, and rest. Tell a grown-up if it is hard to breathe or the cough lasts many days.",
+      "older": "A mild cough is often from a cold or a dry throat. Rest, drink warm water, and avoid dusty air. Tell a parent if breathing is hard, you have chest pain, or the cough does not get better."
+    },
+    {
+      "id": "cold",
+      "category": "symptom",
+      "keywords": ["cold", "runny nose", "sneezing", "sneeze", "blocked nose"],
+      "young": "A cold can make your nose runny. Blow your nose gently, drink water, and rest. Wash your hands so germs do not spread. Tell a grown-up if you feel much worse.",
+      "older": "A common cold can bring a runny nose and sneezing. Rest, drink fluids, and wash your hands often. Use a tissue and throw it away. Tell a parent if you get a high fever or feel very weak."
+    },
+    {
+      "id": "fever",
+      "category": "symptom",
+      "keywords": ["fever", "hot", "temperature"],
+      "young": "If your body feels hot, rest and drink water. Wear light clothes. Tell a grown-up right away so they can check you. I cannot give medicine.",
+      "older": "A mild fever means your body is fighting germs. Rest, drink water, and wear light clothes. Ask a parent to check your temperature. I do not give medicine. If the fever is high or you feel very sick, tell a parent."
+    },
+    {
+      "id": "tummy",
+      "category": "symptom",
+      "keywords": ["tummy", "stomach", "belly", "stomachache", "stomach ache", "tummy ache"],
+      "young": "A tummy ache can happen if you ate too fast or need the toilet. Sit quietly, sip water, and rest. Tell a grown-up if it hurts a lot or you feel like vomiting.",
+      "older": "Mild tummy pain can come from gas, eating too quickly, or needing the bathroom. Rest, sip water, and avoid heavy snacks. Tell a parent if the pain is strong, keeps coming back, or you have vomiting."
+    },
+    {
+      "id": "headache",
+      "category": "symptom",
+      "keywords": ["headache", "head hurt", "head pain", "my head"],
+      "young": "If your head hurts, rest in a quiet place and drink water. Too much screen time can make it worse. Tell a grown-up if it hurts a lot.",
+      "older": "A mild headache can come from less sleep, less water, or long screen time. Rest in a dim room and drink water. Tell a parent if the pain is strong, you feel dizzy, or it does not go away."
+    },
+    {
+      "id": "sore_throat",
+      "category": "symptom",
+      "keywords": ["sore throat", "throat hurt", "throat pain"],
+      "young": "A sore throat can feel scratchy. Sip warm water and rest your voice. Tell a grown-up if it is hard to swallow or you feel hot.",
+      "older": "A sore throat is often from a cold. Drink warm water, rest, and avoid shouting. Tell a parent if swallowing is very painful or you also have a high fever."
+    },
+    {
+      "id": "itch",
+      "category": "symptom",
+      "keywords": ["itch", "itchy", "rash", "scratch"],
+      "young": "Try not to scratch. Wash the spot with clean water. Tell a grown-up, because they can check your skin.",
+      "older": "Itching can come from dry skin, a bite, or a mild rash. Wash with clean water and avoid scratching. Tell a parent so they can look at it. If it spreads or you feel unwell, they may need a doctor."
+    },
+    {
+      "id": "earache",
+      "category": "symptom",
+      "keywords": ["earache", "ear hurt", "ear pain", "my ear"],
+      "young": "Ear pain can feel yucky. Do not put anything in your ear. Tell a grown-up so they can help you.",
+      "older": "Ear pain should be checked by a parent. Do not put cotton, pencils, or drops in your ear unless a doctor says so. Rest and tell a parent, especially if you also have fever."
+    },
+    {
+      "id": "cut",
+      "category": "first_aid",
+      "keywords": ["cut", "scrape", "scratch", "bleeding", "wound"],
+      "young": "If you have a small cut: 1) Tell a grown-up. 2) Wash with clean water. 3) Pat dry. 4) Put a clean bandage. If it bleeds a lot, call a grown-up fast.",
+      "older": "For a small cut or scrape: wash with clean water, pat dry, and cover with a clean bandage. Press gently if it bleeds a little. Tell a parent. If bleeding is heavy or the cut is deep, get adult help immediately."
+    },
+    {
+      "id": "nosebleed",
+      "category": "first_aid",
+      "keywords": ["nosebleed", "nose bleed", "bleeding nose", "nose is bleeding"],
+      "young": "Sit up. Lean a little forward. Pinch the soft part of your nose. Breathe from your mouth. Tell a grown-up. Do not tilt your head back.",
+      "older": "For a nosebleed: sit up, lean slightly forward, and pinch the soft part of your nose for about 10 minutes. Breathe through your mouth. Do not tip your head back. Tell a parent if it does not stop."
+    },
+    {
+      "id": "insect_bite",
+      "category": "first_aid",
+      "keywords": ["insect bite", "mosquito", "bee sting", "sting", "ant bite", "bug bite"],
+      "young": "A small bite can itch. Do not scratch. Wash with water and tell a grown-up. If you feel dizzy or it is hard to breathe, get help fast.",
+      "older": "Wash a mild bite with clean water and try not to scratch. A cold cloth can help the itch. Tell a parent. If you have swelling of the face, trouble breathing, or feel dizzy, this is urgent — get adult help now."
+    },
+    {
+      "id": "burn",
+      "category": "first_aid",
+      "keywords": ["burn", "burned", "hot water", "touched hot"],
+      "young": "If you touch something hot, tell a grown-up at once. Cool the spot under cool water. Do not put ice, oil, or toothpaste on it.",
+      "older": "For a small burn: cool the area under cool (not ice-cold) running water for several minutes. Do not use ice, butter, or toothpaste. Cover loosely and tell a parent. Large or deep burns need a doctor."
+    },
+    {
+      "id": "bump",
+      "category": "first_aid",
+      "keywords": ["bump", "fell", "fall", "bruise", "hit my head"],
+      "young": "If you fall, sit still and tell a grown-up. A small bump can get a cool cloth. If you hit your head or feel sleepy, tell a grown-up right away.",
+      "older": "For a small bump, rest and use a cool cloth. Tell a parent. If you hit your head, feel dizzy, vomit, or feel very sleepy, this needs adult help quickly."
+    },
+    {
+      "id": "sprain",
+      "category": "first_aid",
+      "keywords": ["sprain", "twisted", "ankle", "twisted ankle"],
+      "young": "If your foot or hand hurts after a twist, sit down and tell a grown-up. Rest it and do not jump on it.",
+      "older": "A mild twist needs rest. Sit down, keep the part still, and tell a parent. A cool cloth may help. If you cannot walk or the pain is strong, a parent should check with a doctor."
+    },
+    {
+      "id": "choking",
+      "category": "first_aid",
+      "keywords": ["choking", "something in my throat", "cannot swallow"],
+      "young": "If food is stuck and you cannot breathe, get a grown-up RIGHT NOW. Do not wait. I cannot help with this — an adult must help you.",
+      "older": "If you are choking and cannot breathe or talk, get an adult immediately. This is an emergency. I only give tips and cannot treat choking. Tell a parent or call for help at once."
+    },
+    {
+      "id": "brush_teeth",
+      "category": "habit",
+      "keywords": ["brush", "teeth", "toothbrush", "cavity"],
+      "young": "Brush your teeth in the morning and before bed. Use a little toothpaste. Brush for two songs! Clean teeth help you smile.",
+      "older": "Brush twice a day for about two minutes, especially before bed. Brushing removes sugar and germs that cause cavities. Do not skip the night brush."
+    },
+    {
+      "id": "sleep",
+      "category": "habit",
+      "keywords": ["sleep", "bedtime", "tired", "insomnia"],
+      "young": "Sleep helps your body grow and your brain learn. Try a quiet bedtime. Put screens away and rest.",
+      "older": "Kids need plenty of sleep so the body can repair and the brain can learn. A regular bedtime, less late screen time, and a dark quiet room help. If you cannot sleep for many nights, tell a parent."
+    },
+    {
+      "id": "water",
+      "category": "habit",
+      "keywords": ["water", "thirsty", "drink", "hydrate"],
+      "young": "Water is the best drink for your body! Sip water in the day. It helps you play and think.",
+      "older": "Drinking water keeps you hydrated, helps your tummy, and can reduce headaches. Keep a bottle nearby. Sugary drinks are for sometimes, not all day."
+    },
+    {
+      "id": "food",
+      "category": "habit",
+      "keywords": ["vegetable", "veggies", "fruit", "healthy food", "eat", "breakfast"],
+      "young": "Fruits and veggies give you power to play. Try colourful food on your plate. Breakfast helps you start the day.",
+      "older": "A mix of fruits, vegetables, grains, and protein helps you grow. Breakfast gives energy for school. Too many chips and sweets can make you tired later."
+    },
+    {
+      "id": "exercise",
+      "category": "habit",
+      "keywords": ["exercise", "play", "sport", "run", "football", "running"],
+      "young": "Playing outside makes your heart happy and your bones strong. Run, jump, and have fun!",
+      "older": "Daily play or sport helps your heart, mood, and sleep. Even a walk or stretching is useful. Warm up, drink water, and rest if you feel pain."
+    },
+    {
+      "id": "hands",
+      "category": "habit",
+      "keywords": ["wash hands", "handwash", "germs", "soap", "dirty hands"],
+      "young": "Wash your hands with soap and water before eating and after the toilet. Germs are tiny and soap washes them away. Sing a short song while you wash!",
+      "older": "Handwashing with soap for about 20 seconds lowers germs that cause colds. Wash before meals, after the toilet, and after coughing or sneezing."
+    },
+    {
+      "id": "screens",
+      "category": "habit",
+      "keywords": ["phone", "tv", "screen", "game", "tablet"],
+      "young": "Screens are fun, but your eyes need rest. Play outside too. Stop screens before bedtime.",
+      "older": "Long screen time can tire your eyes and make sleep harder. Take breaks, blink, look far away, and keep phones away at bedtime."
+    },
+    {
+      "id": "medicine",
+      "category": "question",
+      "keywords": ["medicine", "tablet", "syrup", "pill"],
+      "young": "I cannot give medicine. Only a grown-up or a doctor can do that. Never take medicine by yourself.",
+      "older": "I do not suggest medicines. Only a parent or a doctor should give you medicine. Never take leftover tablets on your own."
+    },
+    {
+      "id": "doctor",
+      "category": "question",
+      "keywords": ["doctor", "hospital", "clinic"],
+      "young": "Doctors help us stay well. If you feel very sick, a grown-up can take you to a doctor. I only share tips.",
+      "older": "I am a school project helper, not a real doctor. For anything serious or lasting, a parent should take you to a clinic. My answers are education only."
+    },
+    {
+      "id": "why_sleep",
+      "category": "question",
+      "keywords": ["why sleep", "why do i sleep"],
+      "young": "You sleep so your body can grow and your brain can rest. Sleep is like charging a toy!",
+      "older": "During sleep your body repairs itself and your brain stores what you learned. That is why nights of poor sleep can make you moody or slow at school."
+    },
+    {
+      "id": "why_hands",
+      "category": "question",
+      "keywords": ["why wash", "why soap"],
+      "young": "Soap and water wash away tiny germs you cannot see. Clean hands keep tummy bugs away.",
+      "older": "Hands pick up germs from surfaces and other people. Soap lifts those germs so water can rinse them off, which helps prevent colds and stomach bugs."
+    }
+  ],
+  "fallback": {
+    "young": "I am not sure, {name}. You can ask about cough, tummy ache, first aid, brushing teeth, sleep, or washing hands. If you feel sick, tell a grown-up. I give tips only.",
+    "older": "I did not find a matching tip, {name}. Try asking about a mild symptom (cough, cold, tummy ache), first aid (cut, nosebleed, bite), or a healthy habit (sleep, water, handwashing). I share education only — tell a parent if you feel unwell."
+  }
+}
